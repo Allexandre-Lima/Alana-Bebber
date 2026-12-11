@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alana Bebber · Herbário de pele</title>
+  <meta name="description" content="Alana Bebber, tatuagem fine line em Curitiba. Florais, lírios, escrita delicada e pontilhismo, com atendimento exclusivo para mulheres em estúdio privado no CIC." />
+  <meta name="claude:search" content="Prévia de site para uma tatuadora de fine line: um herbário de pele, com fotos prensadas e presas com fita, um lírio desenhado em traço fino, guirlanda 3D com as favoritas, coleção com filtros, estúdio só para mulheres, etapas que florescem, folha de flash, dúvidas e carta de orçamento. Papel lilás e tinta ameixa." />
+  <meta name="theme-color" content="#F3EEF5" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Courier+Prime&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <canvas id="ink" aria-hidden="true"></canvas>
+
+  <header class="top" id="top">
+    <a class="brand" href="#inicio" aria-label="Alana Bebber, início">Alana Bebber</a>
+    <nav class="index" id="nav" aria-label="Índice">
+      <a href="#favoritas"><i>i.</i> Favoritas</a>
+      <a href="#colecao"><i>ii.</i> Coleção</a>
+      <a href="#estudio"><i>iii.</i> Estúdio</a>
+      <a href="#duvidas"><i>iv.</i> Dúvidas</a>
+      <a class="ask js-wa" data-msg="Olá, Alana! Vim pelo site e queria um orçamento de tatuagem." target="_blank" rel="noopener">Pedir orçamento</a>
+    </nav>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Índice</button>
+  </header>
+
+  <main id="conteudo">
+    <!-- Folha de rosto -->
+    <section class="cover" id="inicio" aria-labelledby="hero-t">
+      <div class="cover-text">
+      <p class="label cover-label" data-hero>Herbário de pele · Curitiba, PR · desde 2022</p>
+      <h1 class="cover-title" id="hero-t" data-hero-title>Alana<br/><span class="indent">Bebber</span></h1>
+      <p class="hand cover-hand" data-hero>com mão leve</p>
+      <p class="cover-lede" data-hero>Tatuagem fine line feita com calma, em estúdio privado no CIC. Lírios, ramos, escrita delicada e pontilhismo, desenhados para o corpo de quem vai usar.</p>
+      <p class="women" data-hero><span class="stamp-ink">Atendimento exclusivo para mulheres</span></p>
+      <div class="cover-cta" data-hero>
+        <a class="tag-btn js-wa" data-msg="Olá, Alana! Vim pelo site e queria um orçamento de tatuagem." target="_blank" rel="noopener"><span class="tag-hole" aria-hidden="true"></span>Pedir orçamento</a>
+        <a class="under" href="#colecao">ver a coleção</a>
+      </div>
+      </div>
+      <div class="cover-art">
+        <svg class="lily" viewBox="0 0 420 640" aria-hidden="true" fill="none">
+<path class="ln stem" d="M222 218 C232 300 200 420 214 520 C222 570 216 610 208 640"/>
+<path class="ln leaf" d="M210 440 C152 420 94 378 62 322 C110 350 160 390 210 440"/>
+<path class="ln ln-thin" d="M204 434 C152 406 112 370 72 332"/>
+<path class="ln leaf" d="M216 520 C262 500 318 468 350 418 C306 440 260 478 216 520"/>
+<path class="ln branch" d="M212 400 C272 380 332 350 360 300"/>
+<path class="ln bud" d="M360 300 C344 272 348 226 372 196 C386 228 382 272 360 300"/>
+<path class="ln ln-thin" d="M362 292 C362 262 366 232 372 204"/>
+<g transform="translate(222 206) rotate(-118)"><path class="ln petal" d="M0 0 C-19.8 -37.5 -26.4 -105.0 -2.2 -150.0 C4.5 -159.0 10.8 -153.0 11.7 -142.0 C22.0 -102.0 16.5 -42.0 0 0"/><path class="ln ln-thin" d="M0 -10 Q3.1 -75.0 -0.9 -138.0"/></g><g transform="translate(222 206) rotate(-66)"><path class="ln petal" d="M0 0 C-21.6 -43.0 -28.8 -120.4 -2.4 -172.0 C5.5 -181.0 13.2 -175.0 14.3 -164.0 C24.0 -117.0 18.0 -48.2 0 0"/><path class="ln ln-thin" d="M0 -10 Q3.4 -86.0 -1.0 -158.2"/></g><g transform="translate(222 206) rotate(-14)"><path class="ln petal" d="M0 0 C-19.8 -40.0 -26.4 -112.0 -2.2 -160.0 C-4.5 -169.0 -10.8 -163.0 -11.7 -152.0 C22.0 -108.8 16.5 -44.8 0 0"/><path class="ln ln-thin" d="M0 -10 Q3.1 -80.0 -0.9 -147.2"/></g><g transform="translate(222 206) rotate(40)"><path class="ln petal" d="M0 0 C-21.6 -42.0 -28.8 -117.6 -2.4 -168.0 C5.0 -177.0 12.0 -171.0 13.0 -160.0 C24.0 -114.2 18.0 -47.0 0 0"/><path class="ln ln-thin" d="M0 -10 Q3.4 -84.0 -1.0 -154.6"/></g><g transform="translate(222 206) rotate(96)"><path class="ln petal" d="M0 0 C-18.9 -35.0 -25.2 -98.0 -2.1 -140.0 C-4.0 -149.0 -9.6 -143.0 -10.4 -132.0 C21.0 -95.2 15.8 -39.2 0 0"/><path class="ln ln-thin" d="M0 -10 Q2.9 -70.0 -0.8 -128.8"/></g><g transform="translate(222 206) rotate(156)"><path class="ln petal" d="M0 0 C-17.1 -29.5 -22.8 -82.6 -1.9 -118.0 C3.5 -127.0 8.4 -121.0 9.1 -110.0 C19.0 -80.2 14.2 -33.0 0 0"/><path class="ln ln-thin" d="M0 -10 Q2.7 -59.0 -0.8 -108.6"/></g>
+<path class="ln ln-thin st" d="M222 206 Q165.5 216.8 104.6 218.3"/><path class="ln anther" d="M98.6 218.3 C99.6 214.3 109.6 214.3 110.6 218.3 C109.6 221.8 99.6 221.8 98.6 218.3"/><path class="ln ln-thin st" d="M222 206 Q168.4 171.5 110.1 136.1"/><path class="ln anther" d="M104.1 136.1 C105.1 132.1 115.1 132.1 116.1 136.1 C115.1 139.6 105.1 139.6 104.1 136.1"/><path class="ln ln-thin st" d="M222 206 Q202.3 147.7 171.6 92.7"/><path class="ln anther" d="M165.6 92.7 C166.6 88.7 176.6 88.7 177.6 92.7 C176.6 96.2 166.6 96.2 165.6 92.7"/><path class="ln ln-thin st" d="M222 206 Q242.2 140.7 244.2 79.9"/><path class="ln anther" d="M238.2 79.9 C239.2 75.9 249.2 75.9 250.2 79.9 C249.2 83.4 239.2 83.4 238.2 79.9"/><path class="ln ln-thin st" d="M222 206 Q275.0 169.5 303.7 132.4"/><path class="ln anther" d="M297.7 132.4 C298.7 128.4 308.7 128.4 309.7 132.4 C308.7 135.9 298.7 135.9 297.7 132.4"/><path class="ln ln-thin st" d="M222 206 Q226.3 157.3 215.3 110.2"/><path class="ln anther" d="M209.3 110.2 C210.3 106.2 220.3 106.2 221.3 110.2 C220.3 113.7 210.3 113.7 209.3 110.2"/>
+</svg>
+        <figure class="spec spec-hero" style="--rot:-3deg">
+          <span class="tape t1" aria-hidden="true"></span><span class="tape t2" aria-hidden="true"></span>
+          <img src="./works/03.webp" alt="Lírios em fine line subindo pelo braço até o ombro" width="1152" height="1440" fetchpriority="high" />
+          <figcaption class="label">Nº 03 · Lírios no braço · 2025<span class="hand note-fav">a favorita dela</span></figcaption>
+        </figure>
+      </div>
+      <p class="folio" aria-hidden="true">fl. 01</p>
+    </section>
+
+    <!-- Mão leve -->
+    <section class="leaf-page light" aria-labelledby="leve-t">
+      <p class="label">fl. 02 · sobre o traço</p>
+      <h2 class="sr-only" id="leve-t">Mão leve</h2>
+      <p class="big-hand" id="leve" aria-hidden="true">mão leve</p>
+      <p class="essay" data-ink>É o que as clientes mais repetem quando saem da sessão. O traço é fino, a agulha é precisa e o desenho nasce de uma conversa, pensado para o lugar do corpo onde vai morar.</p>
+      <div class="pressed">
+        <figure class="spec s-a" style="--rot:2.2deg" data-spec><span class="tape t1" aria-hidden="true"></span><img src="./galeria/02-g.webp" alt="Floral fine line nas costas" loading="lazy" /><figcaption class="label">Floral nas costas · 2026</figcaption></figure>
+        <figure class="spec s-b" style="--rot:-1.6deg" data-spec><span class="tape t2" aria-hidden="true"></span><img src="./galeria/12-g.webp" alt="Frase em letra cursiva ao longo da coluna" loading="lazy" /><figcaption class="label">Escrita na coluna · 2026</figcaption></figure>
+        <figure class="spec s-c" style="--rot:3deg" data-spec><span class="tape t1" aria-hidden="true"></span><img src="./galeria/21-g.webp" alt="Floral com mandala em pontilhismo no braço" loading="lazy" /><figcaption class="label">Pontilhismo no braço · 2025</figcaption></figure>
+        <p class="hand aside a-1" aria-hidden="true">sombra suave,<br/>sem pesar</p>
+      </div>
+    </section>
+
+    <!-- Guirlanda (anel 3D) -->
+    <section class="garland-page" aria-labelledby="fav-t">
+      <div class="chapter">
+        <p class="label">fl. 03 · i.</p>
+        <h2 class="chap-t" id="fav-t" data-ink>A guirlanda das favoritas</h2>
+        <p class="chap-d" data-ink>Catorze trabalhos que a Alana escolheu, presos num círculo. Arraste para girar e toque num deles para abrir.</p>
+      </div>
+      <div class="ring-sec" id="favoritas">
+        <canvas id="ring" tabindex="0" role="application" aria-label="Uma guirlanda de tatuagens. Setas para os lados giram, para cima e para baixo inclinam, Enter abre o trabalho da frente."></canvas>
+        <div id="labels" aria-hidden="true"></div>
+        <div id="marker" aria-hidden="true"></div>
+        <div class="ring-ctrl">
+          <button class="round" id="ring-prev" aria-label="Trabalho anterior">←</button>
+          <div class="caption" aria-live="polite">
+            <span class="cap-num">Nº <b id="cap-n">03</b> de 14</span>
+            <span class="cap-title-mask"><span id="cap-title" class="cap-title">Lírios no braço</span></span>
+          </div>
+          <button class="round" id="ring-next" aria-label="Próximo trabalho">→</button>
+        </div>
+        <button id="view-btn" class="under ghost-btn">ver o círculo</button>
+        <div id="work" class="work" aria-hidden="true" aria-labelledby="w-title">
+          <div class="work-info">
+            <p class="w-line"><span class="w-num label">Nº <b id="w-n">03</b> de 14</span></p>
+            <h3 class="w-line"><span id="w-title">Lírios no braço</span></h3>
+            <dl class="w-facts">
+              <div class="w-line"><span><dt>Categoria</dt><dd id="w-cat"></dd></span></div>
+              <div class="w-line"><span><dt>Local</dt><dd id="w-local"></dd></span></div>
+              <div class="w-line"><span><dt>Ano</dt><dd id="w-year"></dd></span></div>
+              <div class="w-line"><span><dt>Técnica</dt><dd id="w-tech"></dd></span></div>
+            </dl>
+            <p class="w-line w-note"><span id="w-note"></span></p>
+            <div class="w-thumbs" id="w-thumbs" role="group" aria-label="Fotos do trabalho"></div>
+            <div class="w-line w-actions"><span>
+              <a id="w-wa" class="tag-btn" target="_blank" rel="noopener"><span class="tag-hole" aria-hidden="true"></span>Quero uma parecida</a>
+              <button id="w-close" class="under">voltar à guirlanda</button>
+            </span></div>
+            <p class="w-line w-ig"><span><a id="w-ig" target="_blank" rel="noopener">Ver no Instagram</a></span></p>
+          </div>
+        </div>
+        <nav class="sr-list" id="sr-list" aria-label="Trabalhos favoritos"></nav>
+      </div>
+    </section>
+
+    <!-- Coleção -->
+    <section class="collection" id="colecao" aria-labelledby="gal-t">
+      <div class="chapter">
+        <p class="label">fl. 04 · ii.</p>
+        <h2 class="chap-t" id="gal-t" data-ink>A coleção</h2>
+        <p class="chap-d" data-ink>Trabalhos de 2023 a 2026, catalogados por estilo. Toque numa foto para ver de perto.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filtrar por estilo" id="filters"></div>
+      <ul class="sheet-grid" id="grid"></ul>
+      <p class="more"><button class="under" id="show-all" hidden>Mostrar todos</button><a class="under" href="https://www.instagram.com/alana.bebber/" target="_blank" rel="noopener">mais no Instagram</a></p>
+    </section>
+
+    <!-- Estúdio -->
+    <section class="studio" id="estudio" aria-labelledby="std-t">
+      <div class="chapter">
+        <p class="label">fl. 05 · iii.</p>
+        <h2 class="chap-t" id="std-t" data-ink>Um estúdio só de mulheres</h2>
+      </div>
+      <figure class="spec st-pic" style="--rot:-2deg" data-spec><span class="tape t1" aria-hidden="true"></span><span class="tape t2" aria-hidden="true"></span><img src="./works/06.webp" alt="Floral com mandalas em pontilhismo no ombro" loading="lazy" /><figcaption class="label">Floral com mandala · ombro · 2025</figcaption></figure>
+      <div class="letter" data-spec style="--rot:1.2deg">
+        <p>O atendimento é <strong>exclusivo para mulheres</strong>, num estúdio privado no CIC, em Curitiba. Cada sessão tem hora marcada e é só sua: dá para chegar com calma, tirar as dúvidas e ficar à vontade do começo ao fim.</p>
+        <p>A Alana nasceu e mora em Curitiba e tatua desde 2022. Muitas clientes fizeram com ela a primeira tatuagem.</p>
+        <p class="hand sign" aria-hidden="true">Alana</p>
+      </div>
+    </section>
+
+    <!-- Processo -->
+    <section class="process" id="processo" aria-labelledby="proc-t">
+      <div class="chapter">
+        <p class="label">fl. 06</p>
+        <h2 class="chap-t" id="proc-t" data-ink>Da semente à flor</h2>
+      </div>
+      <div class="growth">
+        <svg class="stalk" viewBox="0 0 60 1000" preserveAspectRatio="none" aria-hidden="true" fill="none"><path class="ln" id="stalk-path" d="M30 0 C 14 120 46 230 30 340 C 16 450 44 560 30 670 C 18 780 42 890 30 1000"/></svg>
+        <ol class="steps">
+          <li><span class="bud" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>Conte a ideia</b><span>Mande pelo WhatsApp a referência, o local do corpo e o tamanho aproximado.</span></li>
+          <li><span class="bud" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>O desenho é seu</b><span>A Alana adapta o desenho ao seu corpo e combina o valor e a data com você.</span></li>
+          <li><span class="bud" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>A sessão</b><span>Com hora marcada, em estúdio privado no CIC, só para mulheres.</span></li>
+          <li><span class="bud" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>Os cuidados</b><span>Você sai com as orientações de cicatrização, para a tattoo ficar bonita por muito tempo.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Flash -->
+    <section class="flash" id="flash" aria-labelledby="flash-t">
+      <figure class="spec fl-pic" style="--rot:1.5deg" data-spec><span class="tape t1" aria-hidden="true"></span><span class="tape t2" aria-hidden="true"></span><img src="./flash-combo.webp" alt="Folha de flash com quatro minitatuagens delicadas" width="900" height="1200" loading="lazy" /></figure>
+      <div class="fl-text">
+        <p class="label">fl. 07 · disponível agora</p>
+        <h2 class="chap-t" id="flash-t" data-ink>Folha de flash, quatro minis</h2>
+        <p>Desenhos prontos e delicados, para tatuar na mesma sessão. Escolha os seus e chame no WhatsApp para marcar.</p>
+        <div class="price-tag" aria-label="Preço: 250 reais">
+          <svg class="string" viewBox="0 0 120 60" aria-hidden="true" fill="none"><path class="ln" d="M2 4 C 40 2 70 30 112 40"/></svg>
+          <span class="pt-card"><span class="tag-hole" aria-hidden="true"></span>R$ 250<small>o combo</small></span>
+        </div>
+        <a class="tag-btn js-wa" data-msg="Olá, Alana! Vim pelo site e quero o Combo Flash de 4 minis." target="_blank" rel="noopener"><span class="tag-hole" aria-hidden="true"></span>Quero o combo</a>
+      </div>
+    </section>
+
+    <!-- Dúvidas -->
+    <section class="faq" id="duvidas" aria-labelledby="faq-t">
+      <div class="chapter">
+        <p class="label">fl. 08 · iv.</p>
+        <h2 class="chap-t" id="faq-t" data-ink>Perguntas que sempre chegam</h2>
+      </div>
+      <div class="cards">
+        <details><summary>A Alana atende homens?</summary><p>Não. O atendimento é exclusivo para mulheres.</p></details>
+        <details><summary>Onde fica o estúdio?</summary><p>É um estúdio privado no CIC, em Curitiba/PR. O endereço é enviado quando a sessão é marcada.</p></details>
+        <details><summary>Como peço um orçamento?</summary><p>Pelo WhatsApp. Mande a ideia com fotos de referência, o local do corpo e o tamanho aproximado em centímetros.</p></details>
+        <details><summary>Dá para disfarçar uma mancha ou reformar uma tattoo antiga?</summary><p>Cada caso é avaliado. A Alana já fez desenhos para disfarçar manchas e reforços em tatuagens antigas.</p></details>
+        <details><summary>É a minha primeira tattoo. Tem problema?</summary><p>Nenhum. Muitas clientes fizeram a primeira tatuagem com a Alana, com tempo para tirar todas as dúvidas antes de começar.</p></details>
+      </div>
+    </section>
+
+    <!-- Carta -->
+    <section class="post" id="contato" aria-labelledby="ct-t">
+      <div class="envelope" id="envelope">
+        <div class="env-back" aria-hidden="true"></div>
+        <div class="env-card">
+          <p class="label">fl. 09 · para você</p>
+          <h2 class="chap-t" id="ct-t">Vamos desenhar a sua?</h2>
+          <p>Orçamento pelo WhatsApp (41) 99750-7119. Atendimento exclusivo para mulheres, em estúdio privado no CIC, Curitiba/PR.</p>
+          <p class="cta-row"><a class="tag-btn js-wa" data-msg="Olá, Alana! Vim pelo site e queria um orçamento de tatuagem." target="_blank" rel="noopener"><span class="tag-hole" aria-hidden="true"></span>Pedir orçamento</a><a class="under" href="https://www.instagram.com/alana.bebber/" target="_blank" rel="noopener">@alana.bebber</a></p>
+        </div>
+        <div class="env-front" aria-hidden="true"></div>
+        <div class="env-flap" aria-hidden="true"></div>
+        <span class="wax" aria-hidden="true">A</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p class="hand">prensado à mão em Curitiba</p>
+    <p class="label">Alana Bebber · tatuagem fine line · atendimento exclusivo para mulheres · estúdio privado no CIC, Curitiba/PR</p>
+  </footer>
+
+  <p class="seal" id="seal"><span>só para mulheres</span></p>
+  <div class="petals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+    <button class="under lb-close" id="lb-close">fechar</button>
+    <figure>
+      <img id="lb-img" alt="" />
+      <figcaption><span id="lb-title"></span><span id="lb-meta" class="label"></span><a id="lb-ig" target="_blank" rel="noopener">Ver no Instagram</a></figcaption>
+    </figure>
+    <button class="round lb-prev" id="lb-prev" aria-label="Foto anterior">←</button>
+    <button class="round lb-next" id="lb-next" aria-label="Próxima foto">→</button>
+  </dialog>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
